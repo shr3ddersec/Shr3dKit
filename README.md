@@ -82,6 +82,7 @@ hosts, open ports/ banners, and employee names from different public sources. ht
 * **Recon-ng** is a full-featured Web Reconnaissance framework written in Python. https://bitbucket.org/LaNMaSteR53/recon-ng
 
 ## Weaponization
+* **Exploit Pack** Exploitation Framework with over 39.500+ exploits, monthly zero-days and utilities. https://exploitpack.com/indexexploitpack.html
 * **Composite Moniker** Proof of Concept exploit for CVE-2017-8570. https://github.com/rxwx/CVE-2017-8570
 * **Exploit toolkit CVE-2017-8759** is a handy python script which provides pentesters and security researchers a quick and effective way to test Microsoft .NET Framework RCE. https://github.com/bhdresh/CVE-2017-8759
 * **CVE-2017-11882 Exploit** accepts over 17k bytes long command/code in maximum. https://github.com/unamer/CVE-2017-11882
@@ -156,6 +157,7 @@ hosts, open ports/ banners, and employee names from different public sources. ht
 ## Command and Control
 ### Remote Access Tools
 * **Cobalt Strike** is software for Adversary Simulations and Red Team Operations. https://cobaltstrike.com/
+* **Control Pack** Multi-agent C2 framework designed with stealth and EDR/AV evasion at its core. https://exploitpack.com/indexcontrolpack.html
 * **Empire** is a post-exploitation framework that includes a pure-PowerShell2.0 Windows agent, and a pure Python 2.6/2.7 Linux/OS X agent. https://github.com/EmpireProject/Empire
 * **Metasploit Framework** is a computer security project that provides information about security vulnerabilities and aids in penetration testing and IDS signature development. https://github.com/rapid7/metasploit-framework
 * **SILENTTRINITY** A post-exploitation agent powered by Python, IronPython, C#/.NET. https://github.com/byt3bl33d3r/SILENTTRINITY
